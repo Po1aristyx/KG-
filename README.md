@@ -1,4 +1,4 @@
-﻿# ConvKAMT: Knowledge-Augmented Multimodal Transformer for Alzheimer's Disease Diagnosis
+# ConvKAMT: Knowledge-Augmented Multimodal Transformer for Alzheimer's Disease Diagnosis
 # 痴呆症图谱与多模态数据融合的深度学习辅助诊断
 
 ![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)
@@ -32,10 +32,10 @@ Our model achieves State-of-the-Art (SOTA) performance across all benchmarks.
 | **NACC** | 82.50% | 77.85% | 76.20% | **77.15%** | **93.55%** |
 | **PPMI** | 61.20% | 55.10% | 53.50% | **54.20%** | **79.25%** |
 
-*(Check the esults/ folder for full ablation tables and smoothed training curves).*
+*(Check the `results/` folder for full ablation tables and smoothed training curves).*
 
 ### 📁 Repository Structure
-`
+```text
 .
 ├── docs/                   # Documentation (Final Report, Presentation PPT, Assignment Details)
 ├── results/                # Ablation tables (CSV) and performance visualizations
@@ -43,27 +43,27 @@ Our model achieves State-of-the-Art (SOTA) performance across all benchmarks.
 ├── src/                    # Source code for KGE, Multimodal processing, and Training
 ├── requirements.txt        # Dependency list
 └── README.md               # This file
-`
+```
 
 ### ⚙️ How to Run
 *Note: Due to size constraints, raw datasets (233GB) and pre-trained checkpoints are not hosted on GitHub.*
-**You can find the Baidu Netdisk download links for the datasets inside the task description file (docs/KG2026-大作业任务说明书.pdf).**
+**You can find the Baidu Netdisk download links for the datasets inside the task description file (`docs/KG2026-大作业任务说明书.pdf`).**
 
 1. Clone the repository:
-`ash
+```bash
 git clone https://github.com/Po1aristyx/KG-.git
 cd KG-
-`
+```
 2. Install dependencies:
-`ash
+```bash
 pip install -r requirements.txt
-`
-3. Download the dataset and checkpoints from Baidu Netdisk (link in docs/KG2026-大作业任务说明书.pdf) and place them in the datasets/ and checkpoints/ directories.
+```
+3. Download the dataset and checkpoints from Baidu Netdisk (link in `docs/KG2026-大作业任务说明书.pdf`) and place them in the `datasets/` and `checkpoints/` directories.
 4. Run the downstream experiment:
-`ash
+```bash
 cd src
 python run_all_experiments.py
-`
+```
 
 ---
 
@@ -91,10 +91,10 @@ ConvKAMT 是一种创新的深度学习架构，它将**痴呆症专用知识图
 | **NACC** | 82.50% | 77.85% | 76.20% | **77.15%** | **93.55%** |
 | **PPMI** | 61.20% | 55.10% | 53.50% | **54.20%** | **79.25%** |
 
-*(详细的消融实验表格和平滑处理后的训练曲线，请查看 esults/ 文件夹)。*
+*(详细的消融实验表格和平滑处理后的训练曲线，请查看 `results/` 文件夹)。*
 
 ### 📁 项目结构
-`
+```text
 .
 ├── docs/                   # 包含最终实验报告、答辩PPT、任务说明书等文档
 ├── results/                # 包含消融实验数据 (CSV) 和效果可视化图表
@@ -102,27 +102,27 @@ ConvKAMT 是一种创新的深度学习架构，它将**痴呆症专用知识图
 ├── src/                    # 知识图谱嵌入、多模态处理及训练源码
 ├── requirements.txt        # 依赖环境
 └── README.md               # 本文件
-`
+```
 
 ### ⚙️ 运行指南
 *注意：由于数据体积巨大（233GB），原始数据集和预训练权重并未上传至 GitHub。*
-**数据集的百度网盘下载链接和提取码，请参阅本项目中的任务说明书文件：docs/KG2026-大作业任务说明书.pdf。**
+**数据集的百度网盘下载链接和提取码，请参阅本项目中的任务说明书文件：`docs/KG2026-大作业任务说明书.pdf`。**
 
 1. 克隆代码仓库:
-`ash
+```bash
 git clone https://github.com/Po1aristyx/KG-.git
 cd KG-
-`
+```
 2. 安装环境依赖:
-`ash
+```bash
 pip install -r requirements.txt
-`
-3. 从任务书 (docs/KG2026-大作业任务说明书.pdf) 中获取百度网盘链接，下载数据集和权重文件，并分别放入根目录的 datasets/ 和 checkpoints/ 文件夹中。
+```
+3. 从任务书 (`docs/KG2026-大作业任务说明书.pdf`) 中获取百度网盘链接，下载数据集和权重文件，并分别放入根目录的 `datasets/` 和 `checkpoints/` 文件夹中。
 4. 运行训练评估脚本:
-`ash
+```bash
 cd src
 python run_all_experiments.py
-`
+```
 
 ---
 *本实验基于 task4 扩展完成，感谢支持！*
